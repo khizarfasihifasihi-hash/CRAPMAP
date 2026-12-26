@@ -6,3 +6,5 @@ langchain
 langchain-core
 langchain-groq
 python-dotenv
+python -m playwright --version
+python -m playwright install --list
